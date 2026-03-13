@@ -1,4 +1,5 @@
 1-Sombrero
 2-Calzado
 3-Vestido
-
+4- bikini
+5-carteras
